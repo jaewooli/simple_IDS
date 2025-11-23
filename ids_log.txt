@@ -1,0 +1,682 @@
+2025-11-23 23:32:42,654 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8081
+ * Running on http://172.31.56.148:8081
+2025-11-23 23:32:42,654 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:33:58,563 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:33:58,566 - INFO - 127.0.0.1 - - [23/Nov/2025 23:33:58] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:33:58,804 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:33:58,805 - INFO - 127.0.0.1 - - [23/Nov/2025 23:33:58] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:38:01,019 - ERROR - Exception on /login [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/login'
+2025-11-23 23:38:01,022 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:01] "[35m[1mGET /login?from=/ HTTP/1.1[0m" 500 -
+2025-11-23 23:38:01,267 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:38:01,268 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:01] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:38:04,620 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:38:04,623 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:04] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:38:04,976 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:38:04,978 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:04] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:38:31,219 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:38:31,221 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:31] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:38:31,573 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:38:31,574 - INFO - 127.0.0.1 - - [23/Nov/2025 23:38:31] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:40:11,165 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8081
+ * Running on http://172.31.56.148:8081
+2025-11-23 23:40:11,165 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:40:36,831 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:40:36,831 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:40:45,286 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:40:45,288 - INFO - 127.0.0.1 - - [23/Nov/2025 23:40:45] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:40:45,540 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 58, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:40:45,543 - INFO - 127.0.0.1 - - [23/Nov/2025 23:40:45] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:44:22,231 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:44:22,231 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:44:24,534 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:44:24,547 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:24] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:44:24,774 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:44:24,776 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:24] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:44:46,320 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:44:46,320 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:44:47,914 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:44:47,919 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:47] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:44:48,161 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:44:48,165 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:44:48,766 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/'
+2025-11-23 23:44:48,767 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:48] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:44:49,147 - ERROR - Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/flask/app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/src/main.py", line 59, in proxy
+    resp = requests.request(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 697, in send
+    adapter = self.get_adapter(url=request.url)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jaeu1341/02_CVE_IDS/.venv/lib/python3.12/site-packages/requests/sessions.py", line 792, in get_adapter
+    raise InvalidSchema(f"No connection adapters were found for {url!r}")
+requests.exceptions.InvalidSchema: No connection adapters were found for 'localhost:8080/favicon.ico'
+2025-11-23 23:44:49,149 - INFO - 127.0.0.1 - - [23/Nov/2025 23:44:49] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 23:45:51,297 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:45:51,297 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:45:51,302 - INFO -  * Restarting with stat
+2025-11-23 23:45:52,428 - WARNING -  * Debugger is active!
+2025-11-23 23:45:52,432 - INFO -  * Debugger PIN: 672-000-501
+2025-11-23 23:45:55,078 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:45:55,079 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:45:55,085 - INFO -  * Restarting with stat
+2025-11-23 23:45:56,107 - WARNING -  * Debugger is active!
+2025-11-23 23:45:56,110 - INFO -  * Debugger PIN: 672-000-501
+2025-11-23 23:46:00,988 - INFO - 127.0.0.1 - - [23/Nov/2025 23:46:00] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-23 23:46:01,219 - INFO - 127.0.0.1 - - [23/Nov/2025 23:46:01] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-11-23 23:46:01,367 - INFO - 127.0.0.1 - - [23/Nov/2025 23:46:01] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-11-23 23:46:01,385 - INFO - 127.0.0.1 - - [23/Nov/2025 23:46:01] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=PiJDMNwXQDpl6GVs1FCP HTTP/1.1" 200 -
+2025-11-23 23:46:01,732 - INFO - 127.0.0.1 - - [23/Nov/2025 23:46:01] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-11-23 23:49:27,776 - INFO -  * Detected change in '/home/jaeu1341/02_CVE_IDS/src/main.py', reloading
+2025-11-23 23:49:31,869 - INFO -  * Restarting with stat
+2025-11-23 23:49:32,668 - WARNING -  * Debugger is active!
+2025-11-23 23:49:32,670 - INFO -  * Debugger PIN: 672-000-501
+2025-11-23 23:49:41,454 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:49:41,454 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:49:41,455 - INFO -  * Restarting with stat
+2025-11-23 23:49:42,350 - WARNING -  * Debugger is active!
+2025-11-23 23:49:42,353 - INFO -  * Debugger PIN: 672-000-501
+2025-11-23 23:49:51,584 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "GET / HTTP/1.1" 200 -
+2025-11-23 23:49:51,781 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/jsbundles/styles.css HTTP/1.1[0m" 404 -
+2025-11-23 23:49:51,953 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/scripts/yui/container/assets/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:49:51,955 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/css/responsive-grid.css HTTP/1.1[0m" 404 -
+2025-11-23 23:49:51,959 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/scripts/yui/menu/assets/skins/sam/menu.css HTTP/1.1[0m" 404 -
+2025-11-23 23:49:51,964 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/scripts/yui/container/assets/skins/sam/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:49:51,967 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:51] "[33mGET /static/25a9c258/scripts/behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,118 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "GET /adjuncts/25a9c258/org/kohsuke/stapler/bind.js HTTP/1.1" 200 -
+2025-11-23 23:49:52,285 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/yahoo/yahoo-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,287 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/animation/animation-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,288 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/dom/dom-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,289 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/event/event-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,295 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/dragdrop/dragdrop-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,439 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/container/container-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,604 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/datasource/datasource-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,608 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/connection/connection-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,618 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/autocomplete/autocomplete-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,624 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/menu/menu-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,636 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/element/element-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,763 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/button/button-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,939 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/storage/storage-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,956 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/hudson-behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,957 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/yui/cookie/cookie-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,958 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "[33mGET /static/25a9c258/scripts/sortable.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:52,971 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:52] "GET /adjuncts/25a9c258/hudson/model/View/screen-resolution.js HTTP/1.1" 200 -
+2025-11-23 23:49:53,076 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/jsbundles/vendors.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:53,258 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/jsbundles/sortable-drag-drop.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:53,269 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/images/svgs/logo.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:49:53,292 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "GET /adjuncts/25a9c258/jenkins/views/JenkinsHeader/search-box.js HTTP/1.1" 200 -
+2025-11-23 23:49:53,576 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/jsbundles/keyboard-shortcuts.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:53,606 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "GET /adjuncts/25a9c258/lib/layout/task/task.js HTTP/1.1" 200 -
+2025-11-23 23:49:53,617 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "GET /adjuncts/25a9c258/lib/form/link/link.js HTTP/1.1" 200 -
+2025-11-23 23:49:53,919 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "GET /adjuncts/25a9c258/lib/hudson/widget-refresh.js HTTP/1.1" 200 -
+2025-11-23 23:49:53,939 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/images/title.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:49:53,941 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:53] "[33mGET /static/25a9c258/jsbundles/app.js HTTP/1.1[0m" 404 -
+2025-11-23 23:49:54,298 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:54] "[33mGET /static/25a9c258/favicon.ico HTTP/1.1[0m" 404 -
+2025-11-23 23:49:54,558 - INFO - 127.0.0.1 - - [23/Nov/2025 23:49:54] "[33mGET /static/25a9c258/favicon.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:50:52,835 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:52] "GET / HTTP/1.1" 200 -
+2025-11-23 23:50:53,044 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/css/responsive-grid.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,199 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/jsbundles/styles.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,201 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/container/assets/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,203 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/container/assets/skins/sam/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,209 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,211 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/menu/assets/skins/sam/menu.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,361 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/yahoo/yahoo-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,538 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/dom/dom-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,540 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/event/event-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,546 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/animation/animation-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,548 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/connection/connection-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,552 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/dragdrop/dragdrop-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,681 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/container/container-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,867 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/autocomplete/autocomplete-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,870 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/menu/menu-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,873 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/datasource/datasource-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,876 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/element/element-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:53,883 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:53] "[33mGET /static/25a9c258/scripts/yui/button/button-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,003 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/yui/storage/storage-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,210 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/hudson-behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,213 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/sortable.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,217 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/yui/cookie/cookie-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,220 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/jsbundles/vendors.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,224 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/jsbundles/sortable-drag-drop.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,324 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/images/svgs/logo.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,530 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/jsbundles/keyboard-shortcuts.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,587 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/jsbundles/styles.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,589 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/css/responsive-grid.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,856 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/yui/container/assets/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,858 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/yui/container/assets/skins/sam/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,862 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/scripts/yui/menu/assets/skins/sam/menu.css HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,864 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/jsbundles/app.js HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,899 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /static/25a9c258/images/title.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:50:54,921 - INFO - 127.0.0.1 - - [23/Nov/2025 23:50:54] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-23 23:51:06,858 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:06] "GET / HTTP/1.1" 200 -
+2025-11-23 23:51:07,061 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/container/assets/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,216 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/container/assets/skins/sam/container.css HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,225 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/jsbundles/styles.css HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,227 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/css/responsive-grid.css HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,228 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/dom/dom-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,230 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/menu/assets/skins/sam/menu.css HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,385 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/hudson-behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,545 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/event/event-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,546 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/animation/animation-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,547 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/behavior.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,547 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/yahoo/yahoo-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,550 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/dragdrop/dragdrop-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,680 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/container/container-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,840 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/connection/connection-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,842 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/datasource/datasource-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,845 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/autocomplete/autocomplete-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,847 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/menu/menu-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,850 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/element/element-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:07,966 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:07] "[33mGET /static/25a9c258/scripts/yui/button/button-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,155 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/scripts/sortable.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,158 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/scripts/yui/storage/storage-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,160 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/jsbundles/vendors.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,164 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/scripts/yui/cookie/cookie-min.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,168 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/jsbundles/sortable-drag-drop.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,253 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/images/title.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,462 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/images/svgs/logo.svg HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,470 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/jsbundles/keyboard-shortcuts.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,474 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /static/25a9c258/jsbundles/app.js HTTP/1.1[0m" 404 -
+2025-11-23 23:51:08,501 - INFO - 127.0.0.1 - - [23/Nov/2025 23:51:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-23 23:52:08,119 - INFO -  * Detected change in '/home/jaeu1341/02_CVE_IDS/src/main.py', reloading
+2025-11-23 23:52:10,986 - INFO -  * Restarting with stat
+2025-11-23 23:52:41,857 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8081
+2025-11-23 23:52:41,858 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-23 23:52:41,861 - INFO -  * Restarting with stat
+2025-11-23 23:52:42,735 - WARNING -  * Debugger is active!
+2025-11-23 23:52:42,738 - INFO -  * Debugger PIN: 672-000-501
+2025-11-23 23:52:50,580 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:50] "GET / HTTP/1.1" 200 -
+2025-11-23 23:52:50,747 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:50] "GET /static/25a9c258/jsbundles/styles.css HTTP/1.1" 200 -
+2025-11-23 23:52:50,991 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:50] "GET /static/25a9c258/scripts/yui/menu/assets/skins/sam/menu.css HTTP/1.1" 200 -
+2025-11-23 23:52:50,992 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:50] "GET /static/25a9c258/scripts/behavior.js HTTP/1.1" 200 -
+2025-11-23 23:52:50,994 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:50] "GET /static/25a9c258/scripts/yui/container/assets/container.css HTTP/1.1" 200 -
+2025-11-23 23:52:51,002 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/css/responsive-grid.css HTTP/1.1" 200 -
+2025-11-23 23:52:51,035 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/container/assets/skins/sam/container.css HTTP/1.1" 200 -
+2025-11-23 23:52:51,071 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/event/event-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,299 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/yahoo/yahoo-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,301 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/animation/animation-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,324 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/dom/dom-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,354 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/dragdrop/dragdrop-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,371 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/connection/connection-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,374 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/container/container-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,618 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/autocomplete/autocomplete-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,623 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/datasource/datasource-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,680 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/element/element-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,693 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/storage/storage-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,704 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/button/button-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,708 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/yui/menu/menu-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:51,977 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:51] "GET /static/25a9c258/scripts/sortable.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,024 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/scripts/yui/cookie/cookie-min.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,026 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/scripts/hudson-behavior.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,063 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/sortable-drag-drop.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,071 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/images/svgs/logo.svg HTTP/1.1" 200 -
+2025-11-23 23:52:52,141 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/vendors.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,305 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/keyboard-shortcuts.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,329 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/app.js HTTP/1.1" 200 -
+2025-11-23 23:52:52,369 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /i18n/resourceBundle?baseName=jenkins.dialogs&_=1763909516415 HTTP/1.1" 200 -
+2025-11-23 23:52:52,457 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/images/title.svg HTTP/1.1" 200 -
+2025-11-23 23:52:52,483 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/styles.css.map HTTP/1.1" 200 -
+2025-11-23 23:52:52,488 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-11-23 23:52:52,632 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/sortable-drag-drop.js.map HTTP/1.1" 200 -
+2025-11-23 23:52:52,635 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/vendors.js.map HTTP/1.1" 200 -
+2025-11-23 23:52:52,660 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/keyboard-shortcuts.js.map HTTP/1.1" 200 -
+2025-11-23 23:52:52,755 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:52] "GET /static/25a9c258/jsbundles/app.js.map HTTP/1.1" 200 -
+2025-11-23 23:52:58,346 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:58] "POST /widget/BuildQueueWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:52:58,349 - INFO - 127.0.0.1 - - [23/Nov/2025 23:52:58] "POST /widget/ExecutorsWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:03,024 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:03] "POST /widget/BuildQueueWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:03,351 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:03] "POST /widget/ExecutorsWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:08,334 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:08] "POST /widget/BuildQueueWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:08,351 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:08] "POST /widget/ExecutorsWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:12,869 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:12] "POST /widget/BuildQueueWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:53:13,161 - INFO - 127.0.0.1 - - [23/Nov/2025 23:53:13] "POST /widget/ExecutorsWidget/ajax HTTP/1.1" 200 -
+2025-11-23 23:55:26,115 - INFO - 127.0.0.1 - - [23/Nov/2025 23:55:26] "GET / HTTP/1.1" 200 -
+2025-11-23 23:55:26,196 - INFO - 127.0.0.1 - - [23/Nov/2025 23:55:26] "[31m[1mPOST /cli?remoting=false HTTP/1.1[0m" 403 -
